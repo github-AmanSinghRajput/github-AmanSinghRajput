@@ -17,6 +17,8 @@ Most of my work lives in private repositories, so the contribution graph counts 
 
 [RAGFuse](https://github.com/github-AmanSinghRajput/RAGFuse) is a Python toolkit for asking questions about your own documents. You can switch the AI model (OpenAI, Ollama, LM Studio or a local Hugging Face model) or the vector database (Chroma, Pinecone, Weaviate) in one setting, without changing code. It has a command line and a REST API.
 
+Install it from [PyPI](https://pypi.org/project/ragfuse-ai/) with `pip install ragfuse-ai`.
+
 ## Tech stack
 
 **Languages:** TypeScript, JavaScript, Python, Kotlin, Java 21, SQL
